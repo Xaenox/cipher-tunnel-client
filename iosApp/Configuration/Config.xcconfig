@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=Cipher Tunnel Client
+PRODUCT_BUNDLE_IDENTIFIER=dev.xaenox.cipher_tunnel.client.CipherTunnelClient$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
