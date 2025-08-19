@@ -14,3 +14,11 @@ This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
 
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+
+## VLESS client
+
+The project includes a minimal VLESS client located in `composeApp/src/commonMain/kotlin/dev/xaenox/cipher_tunnel/client/vless`. It provides:
+
+- `VlessConfig` and `VlessConfigParser` for working with VLESS URIs.
+- `VlessClient` which performs a simple VLESS handshake.
+- `VpnController` expect/actual declarations with platform stubs for Android and iOS and a functional JVM implementation.
